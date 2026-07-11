@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gizli Dosya - Şaka</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#0b1118;
+color:white;
+display:flex;
+justify-content:center;
+padding:40px;
+}
+
+.container{
+width:1000px;
+background:#111b27;
+border:1px solid #2c3f57;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 0 40px rgba(0,0,0,.5);
+}
+
+header{
+background:#162434;
+padding:20px;
+text-align:center;
+border-bottom:2px solid #314a67;
+}
+
+header h1{
+font-size:34px;
+letter-spacing:3px;
+}
+
+.warning{
+background:#8b0000;
+padding:12px;
+text-align:center;
+font-weight:bold;
+}
+
+.main{
+display:flex;
+padding:30px;
+gap:30px;
+}
+
+.left{
+width:280px;
+}
+
+.left img{
+width:100%;
+border-radius:8px;
+border:4px solid #2c3f57;
+}
+
+.card{
+margin-top:20px;
+background:#1b2a3b;
+padding:15px;
+border-radius:8px;
+}
+
+.card h3{
+margin-bottom:10px;
+color:#8fd3ff;
+}
+
+.right{
+flex:1;
+}
+
+.section{
+background:#182535;
+padding:20px;
+margin-bottom:20px;
+border-radius:8px;
+}
+
+.section h2{
+margin-bottom:15px;
+color:#6ec6ff;
+}
+
+ul{
+padding-left:20px;
+}
+
+li{
+margin:8px 0;
+}
+
+.level{
+height:18px;
+background:#333;
+border-radius:20px;
+overflow:hidden;
+margin-top:10px;
+}
+
+.bar{
+height:100%;
+width:87%;
+background:linear-gradient(to right,#ffd000,#ff0000);
+animation:grow 2s;
+}
+
+@keyframes grow{
+from{width:0}
+to{width:87%}
+}
+
+button{
+background:#0d6efd;
+color:white;
+border:none;
+padding:15px 30px;
+font-size:18px;
+border-radius:8px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#0b5ed7;
+}
+
+footer{
+padding:25px;
+text-align:center;
+background:#0d1723;
+font-size:15px;
+color:#ddd;
+}
+
+.hidden{
+display:none;
+}
+
+.result{
+text-align:center;
+padding:40px;
+}
+
+.result h1{
+font-size:50px;
+margin-bottom:20px;
+color:#00ff99;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>GİZLİ DOSYA</h1>
+</header>
+
+<div class="warning">
+BU SAYFA TAMAMEN EĞLENCE AMAÇLI HAZIRLANMIŞTIR.
+</div>
+
+<div class="main">
+
+<div class="left">
+
+<img src="neco.png">
+
+<div class="card">
+<h3>Dosya Bilgileri</h3>
+
+<p><b>Dosya No:</b> #2026-84392</p>
+<p><b>Kod Adı:</b> NECO</p>
+<p><b>Durum:</b> Aktif Mizah Dosyası</p>
+
+<p style="margin-top:15px;">
+<b>Tehlike Seviyesi</b>
+</p>
+
+<div class="level">
+<div class="bar"></div>
+</div>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="section">
+<h2>Tespit Edilen Mizahi İhlaller</h2>
+
+<ul>
+<li>🍕 Son pizzayı kimseye sormadan yemek</li>
+<li>☕ Çayı demleyip tek başına bitirmek</li>
+<li>🎮 "Son el." deyip 2 saat daha oynamak</li>
+<li>⏰ "5 dakikaya geliyorum." demek</li>
+<li>😂 Grubun en çok gülen kişisi olmak</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Ele Geçirilen Deliller</h2>
+
+<ul>
+<li>🍕 Boş pizza kutusu</li>
+<li>🥤 Kola kutusu</li>
+<li>🎮 Oyun kolu</li>
+<li>📱 Cevapsız mesajlar</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Karar</h2>
+
+<p>
+
+Arkadaş ortamının oy birliği ile;
+
+<b>1 kutu baklava ısmarlama</b>
+
+ve
+
+<b>1 hafta boyunca çay servisi yapma</b>
+
+kararı verilmiştir.
+
+</p>
+
+<br>
+
+<button onclick="showJoke()">Dosyayı Sonuçlandır</button>
+
+</div>
+
+<div class="result hidden" id="result">
+
+<h1>😂 ŞAKA!</h1>
+
+<p style="font-size:22px;">
+Bu sayfa tamamen eğlence amaçlı hazırlanmıştır.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+Bu içerik gerçek bir kurumla bağlantılı değildir.
+Tamamen mizah ve eğlence amacıyla hazırlanmıştır.
+
+</footer>
+
+</div>
+
+<script>
+
+function showJoke(){
+
+document.querySelectorAll(".section").forEach(x=>{
+x.style.display="none";
+});
+
+document.getElementById("result").classList.remove("hidden");
+
+}
+
+</script>
+
+</body>
+</html>
